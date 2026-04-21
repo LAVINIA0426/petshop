@@ -1,0 +1,135 @@
+@font-face {
+      font-family: 'MinhaFonte';
+      src: url('../fontes/Montserrat-Italic-VariableFont_wght.ttf') format('truetype');
+    }
+
+
+
+
+body{
+    padding: 0;
+    margin: 0;
+    display: block;
+    font-family: 'MinhaFonte', sans-serif;
+}
+
+/* Estilos para o header */
+
+header{
+    margin: 0;
+    background-color: #c47f48;
+    color: #f5f5f5;
+    display: flex;
+    justify-content: space-between;
+}
+
+#icon_pata{
+    width: 50px;
+    height: 50px;
+    margin-left: 10px;
+}
+
+#h1header{
+    font-family: 'MinhaFonte', sans-serif;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.link{
+    text-decoration: none;
+    color: #f5f5f5;
+}
+
+.link:hover{
+    color: #f5f5f5;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn{
+    background-color: #4caf50;
+    text-decoration: none;
+    color: #f5f5f5;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+.btn:hover{
+    background-color: #45a049;
+    color: #f5f5f5;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+main{
+    background-color: #f5e3d0;
+    color: #f5f5f5;
+    display: flex;
+    flex-direction: row;
+    align-items: normal;
+    gap: 20px;
+    padding: 20px;
+    margin: 0;
+}
+
+#textoPag1{
+    background-color: #c47f48;
+    color: #f5f5f5;
+    padding: 20px;
+    margin: 5px;
+    border-radius: 80px;
+    max-width: 800px;
+    max-height: 800px;
+}
+
+section p{
+    text-indent: 1em;
+}
+
+#imgPag1 {
+    background-color: #f5e3d0;
+    display: grid;
+    grid-template-rows: 1fr 1fr; /* duas linhas */
+    height: 500px; /* altura fixa para distribuir */
+    width: 100%;   /* ocupa toda a largura disponível */
+}
+
+#imgPag1 img:first-child {
+    justify-self: start; /* canto esquerdo */
+    align-self: start;   /* topo */
+}
+
+#imgPag1 img:last-child {
+    justify-self: end;   /* canto direito */
+    align-self: end;     /* embaixo */
+}
+
+img{
+    width: 300px;
+    height: 300px;
+}
+
+footer {
+    background-color: #c47f48;
+    height: 30px;
+    text-align: center;
+    margin: 0;
+    width: 100%;
+}
+
+footer p {
+    color: #f5f5f5;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 20px;
+    margin: 0; /* zera a margem do parágrafo */
+}

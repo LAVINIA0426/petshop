@@ -1,0 +1,74 @@
+body{
+    margin: 0;
+    height: 100vh; /* ocupa toda a altura da tela */
+    display: flex;
+    justify-content: center; /* centraliza horizontalmente */
+    align-items: center; 
+}
+header{
+    color: #f5f5f5;
+    padding: 10px;
+    position: absolute; /* fixa no topo */
+    top: 10px;
+    left: 10px;
+}
+button{
+    background-color: #4caf50;
+    border-style: none;
+    color: #f5f5f5;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 8px;
+}
+button:hover{
+    background-color: #45a049;
+    color: #f5f5f5;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+a{
+    text-decoration: none;
+    color: #f5f5f5;
+}
+
+main{
+    text-align: center;
+    flex-direction: column;
+    background-color: #c47f48;
+    color:#f5e3d0 ;
+    width: 400px;
+    border-radius: 30px;
+    padding: 10px;
+    border-radius: 30px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input{
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #f5e3d0;
+}
+
+label{
+    font-size: 18px;
+}
+
+#cadastrar{
+    background-color: #4caf50;
+    border-style: none;
+    text-decoration: none;
+    color: #f5f5f5;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+#cadastrar:hover{
+    background-color: #45a049;
+    color: #f5f5f5;
+    font-weight: bold;
+    cursor: pointer;
+}
